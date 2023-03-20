@@ -14,3 +14,4 @@ NestJs를 사용하면서 필요했던 테크닉들을 기록한 Wiki page 입�
 ### Multiple endpoints
 - Nestjs 에선 GraphQL 로 multiple endpoints 를 사용할 수 있게 해주는데, code first 접근으로는 이것이 동작하지 않는다.
 - Decorater를 쓰는 NestJs 의 특징으로 인한 문제인데, 이 Decorater들은 typescript 의 기능이라 NestJs 의 모듈 시스템과 자동으로 호환되지 않기 때문이다. 이를 NestJs 개발자가 오래전에 인지하였지만, 아직까지 고쳐지지 않고 문서도 갱신되지 않은 상태이다...
+- https://github.com/nestjs/graphql/pull/1432

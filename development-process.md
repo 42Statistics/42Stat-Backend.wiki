@@ -1,4 +1,4 @@
-1. [github projects 사용법](link)
+1. [github projects 사용법](https://github.com/42Statistics/42Stat-Backend/wiki/github-projects-%EC%82%AC%EC%9A%A9%EB%B2%95)
 2. branch 생성
     - branch 이름: <feat, fix, refactor, style>/name
 3. 코드 작업

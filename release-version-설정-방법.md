@@ -1,0 +1,1 @@
+https://github.com/42Statistics/42Stat-Backend/releases

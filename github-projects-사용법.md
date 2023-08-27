@@ -1,7 +1,0 @@
-- projects_Backlog 에 해야하는 일 추가
-- 이번 iteration 에서 할 Backlog 의 카드를 issue 로 변경
-    - projects_Ready 로 자동 이동 됨
-    - Labels, Prioritym Size, iteration 등록
-    - 상세한 작업 내용 기록
-- 작업 시작 시 projects_In progress 로 이동
-    - Assignees 등록

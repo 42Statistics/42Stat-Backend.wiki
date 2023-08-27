@@ -9,3 +9,7 @@
 ### [development process](https://github.com/42Statistics/42Stat-Backend/wiki/development-process)
 
 ### [deployment-process](https://github.com/42Statistics/42Stat-Backend/wiki/deployment-process)
+
+### [release version 설정 방법](https://github.com/42Statistics/42Stat-Backend/wiki/release-version-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95)
+
+### [기여하기]((https://github.com/42Statistics/42Stat-Backend/wiki/기여하기)

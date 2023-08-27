@@ -7,3 +7,5 @@
 ### [폴더 구조](https://github.com/42Statistics/42Stat-Backend/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)
 
 ### [development process](https://github.com/42Statistics/42Stat-Backend/wiki/development-process)
+
+### [deployment-process](https://github.com/42Statistics/42Stat-Backend/wiki/deployment-process)

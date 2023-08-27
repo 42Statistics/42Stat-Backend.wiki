@@ -9,7 +9,7 @@
 2. branch 생성
     - branch 이름: <feat, fix, refactor, style>/name
 3. 코드 작업
-    - [코드 컨벤션](https://github.com/42Statistics/42Stat-Backend/wiki/코드-컨벤션)
+    - [코드 컨벤션](https://github.com/42Statistics/42Stat-Backend/wiki/5%E2%80%901-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-%5B%EC%9D%B4%EB%8F%99%EC%A4%91%5D)
     - [커밋 컨벤션](https://github.com/42Statistics/42Stat-Backend/wiki/커밋-컨벤션)
 4. [rebase & squash commit](https://github.com/42Statistics/42Stat-Backend/wiki/rebase-&-squash-commit)
 5. pull request & delete branch
